@@ -47,3 +47,11 @@ Input could look like selecting the manner and place of articulation in dropdown
 - Implement creaky voice by changing Rosenberg pulse ratios
 - Intonation and tone
 - Clicks and ejectives
+
+## Relevant topics needing study
+
+- Frequency domain
+- Acoustics
+    - Resonators
+- Phonetics
+
